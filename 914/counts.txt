@@ -1,0 +1,14 @@
+#914 click-through, local next start (build of 0ba06dd6), headless, logging POST /api/feature-use per page:
+COUNT / {"event":"siteVisitor"}
+COUNT / {"event":"siteVisitorHome"}
+COUNT / {"event":"siteVisitorLocaleJa"}
+PAGE / ok
+COUNT /dex/tier-list/skill-cards {"event":"siteVisitorTierList"}
+PAGE /dex/tier-list ok
+COUNT /en/simulator {"event":"simulatorWeekVisitorPlain"}
+COUNT /en/simulator?... {"event":"siteVisitorSimulator"}
+COUNT /en/simulator?... {"event":"siteVisitorLocaleEn"}
+PAGE /en/simulator ok
+COUNT /en/dex/reference/p-idols {"event":"siteVisitorDexReference"}
+PAGE /dex/reference/p-idols ok
+PAGE / ok   (second visit: nothing sent, counted once a month)
