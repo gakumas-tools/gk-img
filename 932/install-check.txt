@@ -1,0 +1,7 @@
+Local production build of bf56ed85 (next build --webpack, next start), headless Chrome:
+/simulator  MANIFEST /api/manifest/ja no errors | INSTALLABILITY []
+/en/dex     MANIFEST /api/manifest/en no errors | INSTALLABILITY []
+tab:        sent siteVisitor, siteVisitorSimulator, siteVisitorLocaleJa; on appinstalled: appInstalled
+standalone (navigator.standalone): sent siteVisitor, siteVisitorSimulator, siteVisitorLocaleJa, siteVisitorInstalled
+/api/manifest/ja:
+{"id":"/simulator","name":"Gakumas Tools - 学マスツール","short_name":"学マスツール","lang":"ja","start_url":"/simulator","scope":"/","display":"standalone","background_color":"#f2f2f5","theme_color":"#e8412c","icons":[{"src":"/app-icons/192.png","sizes":"192x192","type":"image/png"},{"src":"/app-icons/512.png","sizes":"512x512","type":"image/png"},{"src":"/app-icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
