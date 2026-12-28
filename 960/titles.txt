@@ -1,0 +1,15 @@
+next start on e22e2e8 (next build --webpack ok), <title> per page:
+/dex/reference/support-cards  サポートカード一覧 | P図鑑 - Gakumas Tools - 学マスツール  [200]
+/dex/reference/skill-cards  スキルカード一覧 | P図鑑 - Gakumas Tools - 学マスツール  [200]
+/dex/reference/p-items  Pアイテム一覧 | P図鑑 - Gakumas Tools - 学マスツール  [200]
+/dex/reference/stages  ステージ一覧 | P図鑑 - Gakumas Tools - 学マスツール  [200]
+/dex/tier-list/support-cards  サポートカード | ティア表 - Gakumas Tools - 学マスツール  [200]
+/dex/tier-list/p-idols  Pアイドル | ティア表 - Gakumas Tools - 学マスツール  [200]
+/en/dex/reference/support-cards  Support cards list | P-Index - Gakumas Tools  [200]
+/en/dex/tier-list/skill-cards  Skill cards | Tier Lists - Gakumas Tools  [200]
+/es/dex/reference/p-drinks  Lista de Bebidas P | Índice P - Gakumas Tools  [200]
+/ko/dex/tier-list/support-cards  서포트 카드 | 티어리스트 - Gakumas Tools - 학원마스 툴  [200]
+/zh-Hans/dex/reference/support-cards  支援卡一览 | 制作人图鉴 - 学园偶像大师工具站  [200]
+/dex/reference/support-cards/4  あなたにも作ってあげる！の性能 | サポートカード - …  [200] (unchanged)
+/dex  P図鑑 - Gakumas Tools - 学マスツール  [200] (unchanged)
+/dex/tier-list/nope  [404] (unchanged)
